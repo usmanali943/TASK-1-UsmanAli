@@ -17,4 +17,4 @@ This is my first project built during the Generative AI Industrial Training at D
 1. **Clone the repository:**
    Open your terminal or command prompt, and run the following command to download the project to your computer:
    ```bash
-   git clone [https://github.com/usmanali943/TASK-1-UsmanAli.git](https://github.com/usmanali943/TASK-1-UsmanAli.git)
+   git clone [https://github.com/usman-ali5/TASK-1-UsmanAli.git](https://github.com/usman-ali5/TASK-1-UsmanAli.git)
