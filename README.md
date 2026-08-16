@@ -2,6 +2,9 @@
 
 This is my first project built during the Generative AI Industrial Training at DecodeLabs. 
 
+## 📌 Description
+A Python-based command-line AI chatbot powered by the Google Gemini API. This project demonstrates secure API key management using environment variables (`.env`) and robust error handling to interact conversationally with Google's generative models.
+
 ## Features
 - Connects with Google Gemini model.
 - Maintains chat session and handles user input.
